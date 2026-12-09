@@ -16,7 +16,6 @@ dsa_mega_project/
 ├── input_folder/
 │   └── readings.txt                      # Daily electricity readings (1 day per line, ';' inline comment)
 ├── source/
-│   ├── electricity_monitoring.c          # Pure C implementation
 │   ├── electricity_monitoring.cpp        # C++ implementation
 │   └── ElectricityMonitoring.java        # Java implementation
 └── build/                                # Compiled binaries & .class files (gitignored)
@@ -43,12 +42,6 @@ Example:
 
 Run all commands from the project root (`dsa_mega_project/`):
 
-### C
-```bash
-gcc -std=c11 -Wall -Wextra -O2 source/electricity_monitoring.c -o build/electricity_monitoring_c
-./build/electricity_monitoring_c
-```
-
 ### C++
 ```bash
 g++ -std=c++17 -Wall -Wextra -O2 source/electricity_monitoring.cpp -o build/electricity_monitoring_cpp
@@ -58,10 +51,10 @@ g++ -std=c++17 -Wall -Wextra -O2 source/electricity_monitoring.cpp -o build/elec
 ### Java
 ```bash
 javac -d build source/ElectricityMonitoring.java
-java -cp build ElectricityMonitoring
+java -cp build ElectricityConsumptionMonitoring
 ```
 
-*(Optional: pass a custom readings file path as the first CLI argument, e.g. `./build/electricity_monitoring_c path/to/file.txt`.)*
+*(Optional: pass a custom readings file path as the first CLI argument, e.g. `./build/electricity_monitoring_cpp path/to/file.txt`.)*
 
 
 Time Complexity
