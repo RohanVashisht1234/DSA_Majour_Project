@@ -1,0 +1,1 @@
+500 ; Day 1 boundary reading (kWh)

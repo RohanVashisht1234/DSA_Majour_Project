@@ -1,0 +1,4 @@
+10 ; Day 1 reading
+20 ; Day 2 reading
+30 ; Day 3 reading
+40 ; Day 4 reading
